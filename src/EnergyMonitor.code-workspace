@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "../../../../My Programs/EnergyMonitor"
+		},
+		{
+			"name": "Energy Monitor",
+			"path": ".."
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"istream": "cpp",
+			"*.tcc": "cpp",
+			"xutility": "cpp"
+		}
+	}
+}
